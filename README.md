@@ -1,8 +1,8 @@
 <img src="./assets/header.svg" width="100%" alt="Terminal session. whoami: Narendra Sunar, AI Full-Stack Software Engineer, Sydney. Focus: shipping production software with coding agents, MCP and Agent Skills. Agent run: plan, implement, test, human review, ship.">
 
-### I build web products, and the agent workflows that build them.
+### I build web and mobile products, and the agent workflows that build them.
 
-Nine years of building products end to end, from API design, data modelling and background processing through to the React front end, taught me what production-ready means. Now I point that judgement at AI-driven development: coding agents do the typing, and I own the architecture, the review and the release.
+Nine years of building products end to end, from API design, data modelling and background processing through to React on the web and React Native on mobile, taught me what production-ready means. Now I point that judgement at AI-driven development: coding agents do the typing, and I own the architecture, the review and the release.
 
 <img src="./assets/loop.svg" width="100%" alt="How I ship: I own spec, review and ship. A coding agent executes plan, build and test, and I verify. Review can send changes back to build.">
 
@@ -12,7 +12,7 @@ Nine years of building products end to end, from API design, data modelling and 
 - **Extending agents:** I build MCP servers and Agent Skills that give agents reusable tools, context and task-specific capabilities.
 - **Keeping AI code honest:** verification, guardrails, and security and privacy checks on everything a model writes.
 - **Backend depth:** I design GraphQL and REST APIs, model PostgreSQL schemas, optimise slow queries, and move heavy work onto background jobs, queues and caches.
-- **Front end and platform:** I own a React design system, and deploy and operate production workloads on Azure with CI/CD and observability.
+- **Web, mobile and platform:** I own a React design system, build React Native mobile app features, and deploy and operate production workloads on Azure with CI/CD and observability.
 
 ### Toolbox
 
@@ -21,7 +21,7 @@ Nine years of building products end to end, from API design, data modelling and 
 | **AI** | Claude Code · Model Context Protocol (MCP) · Agent Skills · agentic workflows · prompt and context engineering |
 | **Backend** | Ruby on Rails · API design (GraphQL and REST) · background jobs and queues (Sidekiq) · caching (Redis) · TDD |
 | **Data** | PostgreSQL · schema design · query optimisation · database scaling |
-| **Frontend** | React · TypeScript · Flow · Relay · design systems |
+| **Web and mobile** | React · React Native · TypeScript · Flow · Relay · design systems |
 | **Platform** | Azure · Terraform · CI/CD (GitHub Actions) · observability (Sentry, Datadog) |
 
 ### Path so far
@@ -30,8 +30,8 @@ Nine years of building products end to end, from API design, data modelling and 
 2017        2019             2021             2022           2024          now
  ●───────────●────────────────●────────────────●──────────────●─────────────▶
  Ansrsource  Narmada Infosys  Danphe Software  Domain Group   Sydney
- HTML/CSS/JS Rails e-commerce Labs, Kathmandu  Sydney         Rails · React · APIs · Azure
-                              Rails · React    Rails · React  + AI-driven development
+ HTML/CSS/JS Rails e-commerce Labs, Kathmandu  Sydney         Rails · React · React Native
+                              Rails · React    Rails · React  APIs · Azure · AI-driven dev
                                                TypeScript
 ```
 
