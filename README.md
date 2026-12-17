@@ -10,7 +10,7 @@ Nine years of building products end to end, from API design, data modelling and 
 
 - **Agent-driven delivery:** implementation, refactoring, debugging, tests and docs run through Claude Code, and every change still passes human review before release.
 - **Agent tooling:** I've built 20+ Agent Skills, a PR-review subagent and quality-gate hooks for Claude Code. They cut releases with a blast-radius risk scan and release notes, run QA in a real browser, analyse tickets and keep pull requests moving.
-- **AI in the product:** I deliver and review clinician-facing AI features, including an AI scribe integration and generated care plans, with a rule that a clinician edits a plan before a patient ever sees it.
+- **AI in the product:** I deliver and review user-facing AI features, including an AI transcription integration and AI-assisted document generation, with a rule that a person edits the output before anyone else sees it.
 - **Keeping AI code honest:** verification, guardrails, and security and privacy checks on everything a model writes.
 - **Backend depth:** I design GraphQL and REST APIs, model PostgreSQL schemas, optimise slow queries, and move heavy work onto background jobs, queues and caches.
 - **Design system:** I built and lead a component library that spans web and mobile: 120+ React components imported by 1,300+ files, plus a React Native counterpart with Storybook and Figma-aligned design tokens.
