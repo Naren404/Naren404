@@ -9,13 +9,13 @@ Nine years of building products end to end, from API design, data modelling and 
 ### What that looks like
 
 - **Agent-driven delivery:** implementation, refactoring, debugging, tests and docs run through Claude Code, and every change still passes human review before release.
-- **Extending agents:** I build MCP servers and Agent Skills that give agents reusable tools, context and task-specific capabilities.
+- **Agent tooling:** I've built 20+ Agent Skills, a PR-review subagent and quality-gate hooks for Claude Code. They cut releases with a blast-radius risk scan and release notes, run QA in a real browser, analyse tickets and keep pull requests moving.
 - **AI in the product:** I deliver and review clinician-facing AI features, including an AI scribe integration and generated care plans, with a rule that a clinician edits a plan before a patient ever sees it.
 - **Keeping AI code honest:** verification, guardrails, and security and privacy checks on everything a model writes.
 - **Backend depth:** I design GraphQL and REST APIs, model PostgreSQL schemas, optimise slow queries, and move heavy work onto background jobs, queues and caches.
 - **Design system:** I built and lead a component library that spans web and mobile: 120+ React components imported by 1,300+ files, plus a React Native counterpart with Storybook and Figma-aligned design tokens.
-- **Mobile:** core engineer on a React Native app (Expo, Relay, TypeScript) from its first commit, with 200+ merged pull requests covering feature screens, biometric and PIN login, two languages and over-the-air releases.
-- **Mobile security:** I hardened that app for penetration testing with certificate pinning, screen protection, and root, jailbreak, emulator and hooking detection.
+- **Mobile:** core engineer on a React Native app (Expo, Relay, TypeScript) from its first commit, with 200+ merged pull requests: feature screens, biometric and PIN login, two languages, over-the-air releases, and hardening such as certificate pinning and root and jailbreak detection.
+- **Proofs of concept:** sole author of POCs for a standalone React and Vite front end decoupled from a Rails monolith, and for extracting the design system into its own package.
 - **Platform:** I deploy and operate production workloads on Azure with Terraform, CI/CD and observability.
 
 ### Toolbox
