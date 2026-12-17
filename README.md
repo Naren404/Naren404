@@ -10,19 +10,19 @@ Nine years of building products end to end, from API design, data modelling and 
 
 - **Agent-driven delivery:** implementation, refactoring, debugging, tests and docs run through Claude Code, and every change still passes human review before release.
 - **Agent tooling:** I've built 20+ Agent Skills, a PR-review subagent and quality-gate hooks for Claude Code. They cut releases with a blast-radius risk scan and release notes, run QA in a real browser, analyse tickets and keep pull requests moving.
-- **AI in the product:** I deliver and review user-facing AI features, including an AI transcription integration and AI-assisted document generation, with a rule that a person edits the output before anyone else sees it.
+- **LLM prototype to production:** I built the first working version of an LLM summary feature on Claude via AWS Bedrock, since taken to production by the team. Structured output goes through a forced tool call, inference stays in-region for data residency, and counts, ranking and time zones are computed in code, not by the model.
+- **AI in the product:** I deliver and review user-facing AI features: an AI scribe integration, AI summaries, and AI document generation such as care plans and safety plans, with a rule that a person edits the output before anyone else sees it.
 - **Keeping AI code honest:** verification, guardrails, and security and privacy checks on everything a model writes.
-- **Backend depth:** I design GraphQL and REST APIs, model PostgreSQL schemas, optimise slow queries, and move heavy work onto background jobs, queues and caches.
+- **Backend and platform:** I design GraphQL and REST APIs, model PostgreSQL schemas, optimise slow queries, move heavy work onto background jobs, queues and caches, and run production on Azure with Terraform, CI/CD and observability.
 - **Design system:** I built and lead a component library that spans web and mobile: 120+ React components imported by 1,300+ files, plus a React Native counterpart with Storybook and Figma-aligned design tokens.
 - **Mobile:** core engineer on a React Native app (Expo, Relay, TypeScript) from its first commit, with 200+ merged pull requests: feature screens, biometric and PIN login, two languages, over-the-air releases, and hardening such as certificate pinning and root and jailbreak detection.
-- **Proofs of concept:** sole author of POCs for a standalone React and Vite front end decoupled from a Rails monolith, and for extracting the design system into its own package.
-- **Platform:** I deploy and operate production workloads on Azure with Terraform, CI/CD and observability.
+- **TypeScript migration:** I led a web front end from Flow to 100% TypeScript in six months, 1,500+ files, with 33 of the 35 migration pull requests.
 
 ### Toolbox
 
 | | |
 |---|---|
-| **AI** | Claude Code · Model Context Protocol (MCP) · Agent Skills · agentic workflows · prompt and context engineering |
+| **AI** | Claude Code · AWS Bedrock · structured output · Model Context Protocol (MCP) · Agent Skills · agentic workflows · prompt and context engineering |
 | **Backend** | Ruby on Rails · API design (GraphQL and REST) · background jobs and queues (Sidekiq) · caching (Redis) · TDD |
 | **Data** | PostgreSQL · schema design · query optimisation · database scaling |
 | **Web and mobile** | React · React Native (Expo) · TypeScript · Flow · Relay · design systems · Storybook · design tokens |
