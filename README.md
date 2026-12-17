@@ -12,7 +12,10 @@ Nine years of building products end to end, from API design, data modelling and 
 - **Extending agents:** I build MCP servers and Agent Skills that give agents reusable tools, context and task-specific capabilities.
 - **Keeping AI code honest:** verification, guardrails, and security and privacy checks on everything a model writes.
 - **Backend depth:** I design GraphQL and REST APIs, model PostgreSQL schemas, optimise slow queries, and move heavy work onto background jobs, queues and caches.
-- **Web, mobile and platform:** I own a React design system, build React Native mobile app features, and deploy and operate production workloads on Azure with CI/CD and observability.
+- **Design system:** I built and lead a component library that spans web and mobile: 120+ React components imported by 1,300+ files, plus a React Native counterpart with Storybook and Figma-aligned design tokens.
+- **Mobile:** core engineer on a React Native app (Expo, Relay, TypeScript) from its first commit, with 200+ merged pull requests covering feature screens, biometric and PIN login, two languages and over-the-air releases.
+- **Mobile security:** I hardened that app for penetration testing with certificate pinning, screen protection, and root, jailbreak, emulator and hooking detection.
+- **Platform:** I deploy and operate production workloads on Azure with Terraform, CI/CD and observability.
 
 ### Toolbox
 
@@ -21,7 +24,7 @@ Nine years of building products end to end, from API design, data modelling and 
 | **AI** | Claude Code · Model Context Protocol (MCP) · Agent Skills · agentic workflows · prompt and context engineering |
 | **Backend** | Ruby on Rails · API design (GraphQL and REST) · background jobs and queues (Sidekiq) · caching (Redis) · TDD |
 | **Data** | PostgreSQL · schema design · query optimisation · database scaling |
-| **Web and mobile** | React · React Native · TypeScript · Flow · Relay · design systems |
+| **Web and mobile** | React · React Native (Expo) · TypeScript · Flow · Relay · design systems · Storybook · design tokens |
 | **Platform** | Azure · Terraform · CI/CD (GitHub Actions) · observability (Sentry, Datadog) |
 
 ### Path so far
